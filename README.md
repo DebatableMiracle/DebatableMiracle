@@ -2,38 +2,84 @@
   <img src="https://raw.githubusercontent.com/debatableMiracle/DebatableMiracle/master/name.svg" alt="Anubhav Verma" />
 </h1>
 
-## Hey! 👋
-I'm Anubhav Verma, an engineering student passionate about Deep learning and AI Robotics, Embedded Systems, and more!
+## Hi,
+## Hi,
+I'm Anubhav — an Electrical Engineering student working on robotics and reinforcement learning, focused on building AI systems that interact with the physical world.
 
-- 🤖 Enthusiast in **Robotics,Reinforcement Learning, AI, and Machine Learning**
-- 🔌 Working with **Electronics, Embedded Systems, and IoT**
-- 💡 Passionate about **Computer Vision, NLP, and AI-driven applications**
-- 🛠️ Exploring **MLOps, automation, and AI-based assistants**
+I have a strong foundation in electronics and real-world systems, along with hands-on experience in AI and machine learning. This lets me approach problems as a generalist who can connect hardware, control, and learning-based methods in practical ways.
 
-## Skills
-- 👨‍💻 **Programming**: Python, C, C++
-- 🔍 **AI & ML**: TensorFlow, PyTorch, OpenCV
-- 🔧 **Hardware & Embedded Systems**: ESP32, Raspberry Pi, Jetson Nano, Arduino, MediaPipe, CSI-based sensing,
-- 🏗 **Software Development**:  PyQt, Node.js, React, Three.js, TailwindCSS, Flutter, Gradio, Streamlit
-- 🛢 **Databases**: MySQL, Firebase, MongoDB
-- 📡 **Networking & Cloud**: Render, Edge AI, Azure, AWS
+I’m currently exploring how reinforcement learning, perception, and embedded systems can be integrated to design robust and scalable robotic systems, while also working on advanced AI paradigms such as agentic systems and deeper core AI architectures.
 
-## Some fun things I made 🚀
-### 🔹 [Glance: AI-Powered Screen Assistant](https://github.com/anubhavverma/glance)
-A **Google Lens-inspired AI assistant application for PC**, using multimodal AI models to analyze and interact with the screen in real-time.
+---
 
-### 🔹 ESP32-Based CSI Heart Rate Monitor
-A research-driven **WiFi Channel State Information-based non-contact heart rate monitor**.
+## Focus Areas
+- Reinforcement Learning and Imitation Learning
+- Agentic AI and Automation systems
+- Robotics and Physical AI
+- Multi-Agent Systems
+- Vision-Language-Action Models
+- Embedded AI and Edge Systems
 
-### 🔹[Parrot-TTS](https://github.com/DebatableMiracle/Parrot-Text-To-Speech.git)
-A Voice cloning Text to speech with emotional and accent control using OpenVoice models with models.
+---
 
-### 🔹[Ghost Agent (beta)](https://marketplace.visualstudio.com/items/?itemName=debatableMiracle.ghost-agent-beta)
-An Agentic AI based VS code extension which uses Gemini (working on claude integration) to read/write/run/observe your Jupyter Notebooks. The agent can do task in multiple steps to acheive results (given the prompt is clear lol) looping multiple times in the notebook via a Think Act Observe loop. Check the beta out and give your bugs and I'll fix it!
+## Selected Projects
 
-Also check out my [hugging face](https://huggingface.co/honestlyanubhav) for more of my deployed projects such as my sample [Agent named Alfred](https://huggingface.co/spaces/honestlyanubhav/AlfredAgent) which uses a internet search tool to give you the best and updated results or the [semantic book recommender](https://huggingface.co/spaces/honestlyanubhav/bookworm-v1-book-recommender) which recommends books based on the query and your mood!
+### Sample-Efficient Reinforcement Learning with Human-in-the-Loop
+Explored human feedback to improve sample efficiency and stability in reinforcement learning.
+- Designed RL pipelines integrating human guidance into training loops.
+- Studied trade-offs between autonomy and human intervention in policy learning.
 
-## Contact 📬
-- 🌐 [GitHub](https://github.com/DebatableMiracle)
-- 📧 Email: anubhavvermadelhi@gmail.com or mail me at 22ev3007@rgipt.ac.in
+Link for now: https://www.hatchr.in/project/sample-efficient-reinforcement-learning-with-human-in-loop-33a4daa0
+
+---
+
+### Imitation Learning for Robots in Simulation
+Studied behavior cloning and imitation-based policy learning in simulated robotic environments.
+- Implemented imitation learning pipelines for robotic control tasks.
+- Analyzed generalization and policy transfer in simulated settings.
+
+Link for now: https://www.hatchr.in/project/imitation-learning-for-robots-in-simulation-11d5dbb4
+
+---
+
+### CSI-Based Contactless Heart Rate Monitoring (ESP32)
+Built a non-contact physiological sensing system using WiFi CSI and deep learning.
+- Designed an embedded sensing pipeline on ESP32.
+- Combined signal processing with LSTM-CNN models for estimation.
+
+---
+
+### Multi-Agent Reinforcement Learning in Soccer-Twos
+Explored cooperative behavior in multi-agent RL environments.
+- Trained agents using self-play and reward shaping.
+- Studied emergent coordination strategies in simulated teams.
+Link: https://huggingface.co/spaces/unity/ML-Agents-SoccerTwos You can search my username honestlyanubhav there to experience my model play other models in real-time! It has an 1700-1800 elo through self play so, not the best but up there! 
+---
+
+### Amazon ML Challenge — Multimodal Price Prediction
+Built multimodal models using text and image embeddings.
+- Fine-tuned transformer models and applied ensemble methods.
+- Focused on robustness and generalization.
+Link: I'll add the link soon as I get time lol.
+
+---
+
+## Technical Background
+
+AI & Robotics  
+Reinforcement Learning, Imitation Learning, Multi-Agent Systems, Computer Vision, Deep Learning, Control Systems, ROS, Simulation
+
+Embedded & Electronics  
+ESP32, Raspberry Pi, Jetson Nano, IoT, Signal Processing, Control Systems, Network Analysis, Real-Time Systems
+
+Programming & Tools  
+Python, C/C++, PyTorch, TensorFlow, OpenCV, Linux, Git, Docker
+
+---
+
+## Links
+GitHub: https://github.com/DebatableMiracle  
+Hugging Face: https://huggingface.co/honestlyanubhav  
+
+You can also find some experimental models and agent prototypes on my Hugging Face profile.
 
