@@ -3,7 +3,6 @@
 </h1>
 
 ## Hi,
-## Hi,
 I'm Anubhav — an Electrical Engineering student working on robotics and reinforcement learning, focused on building AI systems that interact with the physical world.
 
 I have a strong foundation in electronics and real-world systems, along with hands-on experience in AI and machine learning. This lets me approach problems as a generalist who can connect hardware, control, and learning-based methods in practical ways.
