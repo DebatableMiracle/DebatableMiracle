@@ -74,9 +74,8 @@ Always happy to discuss interesting research ideas, robotics projects, collabora
 - Personal: [anubhavvermadelhi@gmail.com](mailto:anubhavvermadelhi@gmail.com)
 
 **Elsewhere**
-- [GitHub](https://github.com/DebatableMiracle)
-- [Hugging Face](https://huggingface.co/honestlyanubhav)
-- [LinkedIn](https://www.linkedin.com/in/anubhav-vrma/)
-- [Personal Website](https://feedback-two-phi.vercel.app)
+- [GitHub](https://github.com/DebatableMiracle) - You're already here?
+- [Hugging Face](https://huggingface.co/honestlyanubhav) - If you wanna check out what AI stuff I made mostly in RL and Robot Learning, there was a time I did some AI agents stuff which I'm embarassed about coz I hate em rn
+- [LinkedIn](https://www.linkedin.com/in/anubhav-vrma/) - If you prefer mantaining an exquisitely professional decorum
+- [Personal Website](https://feedback-two-phi.vercel.app) - I  also had a tiny interest in writing stuff around metaphysics, philosophy, AI and technology.. so here's my personal website
 
-You'll also find experimental models, agent prototypes, and ongoing projects on my Hugging Face profile.
