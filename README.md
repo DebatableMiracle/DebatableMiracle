@@ -3,25 +3,27 @@
 </h1>
 
 ## Hi,
-I'm Anubhav — an Electrical Engineering student working on robotics and reinforcement learning, focused on building AI systems that interact with the physical world.
+I'm Anubhav! I'm an M.S. research student @IIT Delhi working on Co-operative Autonomous Driving via Robot Learning methods. I mostly work at the intersection of robotics, reinforcement learning, and intelligent autonomous systems. I'm pretty interested in building AI that learns to interact with the physical world. (obligatory Buzzword: Embodied AI)
 
-I have a strong foundation in electronics and real-world systems, along with hands-on experience in AI and machine learning. This lets me approach problems as a generalist who can connect hardware, control, and learning-based methods in practical ways.
+Coming from an Electrical Engineering background, I enjoy approaching problems from both hardware and software perspectives. I'm comfortable moving between Electronics, control systems and learning based methods to robots and similar systems. You can probably count me more as a generalist Roboticist!
 
-I’m currently exploring how reinforcement learning, perception, and embedded systems can be integrated to design robust and scalable robotic systems, while also working on advanced AI paradigms such as agentic systems and deeper core AI architectures.
-
----
-
-## Focus Areas
-- Reinforcement Learning and Imitation Learning
-- Agentic AI and Automation systems
-- Robotics and Physical AI
-- Multi-Agent Systems
-- Vision-Language-Action Models
-- Embedded AI and Edge Systems
+Beyond my current research, I'm interested in exploring how learning, perception, and decision-making come together in highly intelligent adaptable robots. I'm particularly curious about robot learning, foundation models for robotics and their reasoning under uncertainty, world modelling, adapting and generalizing to new environments and objects and ultimately seeking out that X-factor about Human Intelligence for Robots (because LLMs aren't it, man!). There's a lot to explore, and I'm always up for experimenting with ideas across disciplines.
 
 ---
 
-## Selected Projects
+## Research / Work interests
+- Robot Learning: Reinforcement Learning, Imitation Learning, VLAs, Foundation Robotic Models, mostly learning based controls etc
+- Robotics and Physical AI: I'm really open to more hardware centric projects as well! haven't explored the dark side yet
+- Multi-Agent Systems: Multi agent dynamics are pretty complex and unsolved. Non-stationarity, Cooperation-competition trade-offs, communication of intent, scalability.. all are pretty hard problems that really matter in real world deployment often overlooked in research as I'm moving towards research lol.
+- World Models and predictive representations: Humans have pretty complex models of the world around in simple representations, world models do matter i guess, especially looking at in from an RL perspective. 
+- Embedded AI and Edge Systems: used to do during my earlier engineering years, might like brushing off some rust
+
+---
+
+## Some Projects I made coz they were cool (AI wrote the summary honestly,  some day I'll update these i swear)
+
+Honestly idk what to show, maybe I'll add my research work  someday
+
 
 ### Sample-Efficient Reinforcement Learning with Human-in-the-Loop
 Explored human feedback to improve sample efficiency and stability in reinforcement learning.
@@ -63,22 +65,18 @@ Link: I'll add the link soon as I get time lol.
 
 ---
 
-## Technical Background
+## Connect & Find Me
 
-AI & Robotics  
-Reinforcement Learning, Imitation Learning, Multi-Agent Systems, Computer Vision, Deep Learning, Control Systems, ROS, Simulation
+Always happy to discuss interesting research ideas, robotics projects, collaborations, or just nerd out about anything!
 
-Embedded & Electronics  
-ESP32, Raspberry Pi, Jetson Nano, IoT, Signal Processing, Control Systems, Network Analysis, Real-Time Systems
+**Email**
+- Academic: [anubhav@cart.iitd.ac.in](mailto:anubhav@cart.iitd.ac.in)
+- Personal: [anubhavvermadelhi@gmail.com](mailto:anubhavvermadelhi@gmail.com)
 
-Programming & Tools  
-Python, C/C++, PyTorch, TensorFlow, OpenCV, Linux, Git, Docker
+**Elsewhere**
+- [GitHub](https://github.com/DebatableMiracle)
+- [Hugging Face](https://huggingface.co/honestlyanubhav)
+- [LinkedIn](https://www.linkedin.com/in/anubhav-vrma/)
+- [Personal Website](https://feedback-two-phi.vercel.app)
 
----
-
-## Links
-GitHub: https://github.com/DebatableMiracle  
-Hugging Face: https://huggingface.co/honestlyanubhav  
-
-You can also find some experimental models and agent prototypes on my Hugging Face profile.
-
+You'll also find experimental models, agent prototypes, and ongoing projects on my Hugging Face profile.
