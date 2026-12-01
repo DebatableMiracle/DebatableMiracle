@@ -20,7 +20,7 @@ Beyond my current research, I'm interested in exploring how learning, perception
 
 ---
 
-## Some Projects I made coz they were cool (AI wrote the summary honestly,  some day I'll update these i swear)
+## Some Projects I made coz they were cool  (some day I'll update these i swear)
 
 Honestly idk what to show, maybe I'll add my research work  someday
 
